@@ -1,9 +1,11 @@
 {
   "mcpServers": {
-    "databricks-uo": {
-      "command": "python3",
+    "uo": {
+      "command": "databricks-mcp-proxy",
       "args": [
-        "${PLUGIN_ROOT}/scripts/databricks-uo-mcp.py"
+        "serve",
+        "--service",
+        "system.ai.genie_one_mcp"
       ]
     }
   }

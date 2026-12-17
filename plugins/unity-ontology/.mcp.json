@@ -1,10 +1,11 @@
 {
   "mcpServers": {
-    "databricks-uo": {
-      "command": "python3",
+    "uo": {
+      "command": "databricks-mcp-proxy",
       "args": [
-        "-c",
-        "import os, pathlib, sys; roots = [os.environ.get('CLAUDE_PLUGIN_ROOT'), os.environ.get('CODEX_PLUGIN_ROOT'), os.environ.get('PLUGIN_ROOT'), '.', 'plugins/unity-ontology']; hit = next((p for r in roots if r for p in [pathlib.Path(r) / 'scripts' / 'databricks-uo-mcp.py'] if p.is_file()), None) or next((p for base in (pathlib.Path.home() / '.codex', pathlib.Path.home() / '.claude') if base.is_dir() for p in base.rglob('unity-ontology/scripts/databricks-uo-mcp.py')), None); sys.exit('databricks-uo: could not locate scripts/databricks-uo-mcp.py') if not hit else os.execv(sys.executable, [sys.executable, str(hit)])"
+        "serve",
+        "--service",
+        "system.ai.genie_one_mcp"
       ]
     }
   }
