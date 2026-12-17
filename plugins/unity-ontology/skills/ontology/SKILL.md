@@ -1,5 +1,5 @@
 ---
-name: unity-ontology
+name: ontology
 description: >-
   Grounds answers in Databricks Unity Ontology via MCP and captures new
   organizational knowledge safely. Activate whenever a prompt asks about or
@@ -12,7 +12,7 @@ description: >-
 
 # Unity Ontology Grounding & Knowledge Capture
 
-Use the **Unity Ontology MCP** (`databricks-uo`) to ground domain answers in authoritative organizational definitions and capture new knowledge as reviewable drafts.
+Use the **Unity Ontology MCP** (`uo`, powered by `databricks-mcp-proxy`) to ground domain answers in authoritative organizational definitions and capture new knowledge as reviewable drafts.
 
 ## Workflow Overview
 

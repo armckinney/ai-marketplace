@@ -1,11 +1,13 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
   "mcpServers": {
-    "databricks-uo": {
+    "uo": {
       "type": "stdio",
-      "command": "python3",
+      "command": "databricks-mcp-proxy",
       "args": [
-        "${PLUGIN_ROOT}/scripts/databricks-uo-mcp.py"
+        "serve",
+        "--service",
+        "system.ai.genie_one_mcp"
       ]
     }
   }
