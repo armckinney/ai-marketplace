@@ -38,3 +38,6 @@ node_modules/
 !.github/**
 !.devcontainer/**
 !/plugins/**
+
+# Python
+__pycache__/
