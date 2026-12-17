@@ -36,6 +36,17 @@
         "installation": "AVAILABLE"
       },
       "category": "Productivity"
+    },
+    {
+      "name": "unity-ontology",
+      "source": {
+        "source": "local",
+        "path": "./plugins/unity-ontology"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Productivity"
     }
   ]
 }

@@ -11,6 +11,7 @@ Licensed under [Apache-2.0](LICENSE).
 | [`gyrus`](plugins/gyrus) | `1.0.0` | Gyrus: Unified Context Control Plane & Memory Engine for AI Agents | [Plugin Guide](docs/plugins/gyrus.md) |
 | [`dev-essentials`](plugins/dev-essentials) | `1.0.0` | Core personal engineering guardrails, visual-first writing standards, and read-only code review | [Plugin Guide](docs/plugins/dev-essentials.md) |
 | [`career-kit`](plugins/career-kit) | `1.0.0` | Career development toolkit for distilling CAR/XYZ achievements, curating tailored resumes, and preparing stage-specific interview materials | [Plugin Guide](docs/plugins/career-kit.md) |
+| [`unity-ontology`](plugins/unity-ontology) | `0.1.0` | Databricks Unity Ontology MCP integration and grounding skill for domain definitions, business rules, metrics, data caveats, and safe knowledge capture | [Plugin Guide](docs/plugins/unity-ontology.md) |
 
 ## Native Installation
 
@@ -23,6 +24,7 @@ codex plugin marketplace add armckinney/ai-marketplace
 codex plugin add gyrus@ai-marketplace
 codex plugin add dev-essentials@ai-marketplace
 codex plugin add career-kit@ai-marketplace
+codex plugin add unity-ontology@ai-marketplace
 ```
 
 ### Google Antigravity CLI (`agy`)
@@ -31,7 +33,9 @@ codex plugin add career-kit@ai-marketplace
 agy plugin install https://github.com/armckinney/ai-marketplace/tree/main/plugins/gyrus
 agy plugin install https://github.com/armckinney/ai-marketplace/tree/main/plugins/dev-essentials
 agy plugin install https://github.com/armckinney/ai-marketplace/tree/main/plugins/career-kit
+agy plugin install https://github.com/armckinney/ai-marketplace/tree/main/plugins/unity-ontology
 ```
+
 
 ### GitHub Copilot CLI (`copilot`)
 
@@ -40,6 +44,7 @@ copilot plugin marketplace add armckinney/ai-marketplace
 copilot plugin install gyrus@ai-marketplace
 copilot plugin install dev-essentials@ai-marketplace
 copilot plugin install career-kit@ai-marketplace
+copilot plugin install unity-ontology@ai-marketplace
 ```
 
 ### Claude Code CLI (`claude`)
@@ -49,6 +54,13 @@ claude plugin marketplace add armckinney/ai-marketplace
 claude plugin install gyrus@ai-marketplace
 claude plugin install dev-essentials@ai-marketplace
 claude plugin install career-kit@ai-marketplace
+claude plugin install unity-ontology@ai-marketplace
+```
+
+Update all plugins in one command (or run `./scripts/update-plugins.sh` from a local clone):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/armckinney/ai-marketplace/main/scripts/update-plugins.sh | bash
 ```
 
 ## Authoring & Validation
@@ -77,5 +89,6 @@ make list
 - [Plugin Guide: `gyrus`](docs/plugins/gyrus.md)
 - [Plugin Guide: `dev-essentials`](docs/plugins/dev-essentials.md)
 - [Plugin Guide: `career-kit`](docs/plugins/career-kit.md)
+- [Plugin Guide: `unity-ontology`](docs/plugins/unity-ontology.md)
 - [Harness Compatibility Matrix](docs/harness-compatibility.md)
 - [Plugin Authoring & Artifact Scoping Guide](docs/authoring-plugins.md)
