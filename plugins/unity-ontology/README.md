@@ -28,10 +28,29 @@ You can run the bundled `/unity-ontology:setup` skill to check `PATH`, install `
 
 ### 1. Install `databricks-mcp-proxy`
 
+#### Option A: Host Machine
+
 ```bash
 curl -sSL https://raw.githubusercontent.com/armckinney/databricks-mcp-proxy/main/packaging/install.sh | bash
 databricks-mcp-proxy version
 ```
+
+#### Option B: Dev Container Feature
+
+Inside Dev Containers, install both the modern Go `databricks` CLI (`v0.200+`) and `databricks-mcp-proxy` via the [`databricks-mcp` Dev Container Feature](https://github.com/armckinney/containers/tree/main/features/src/databricks-mcp) in [`armckinney/containers`](https://github.com/armckinney/containers):
+
+```jsonc
+{
+  "features": {
+    "https://github.com/armckinney/containers/releases/latest/download/devcontainer-feature-databricks-mcp.tgz": {
+      "databricksCliVersion": "latest",
+      "databricksMcpProxyVersion": "latest"
+    }
+  }
+}
+```
+
+See the [feature README](https://github.com/armckinney/containers/tree/main/features/src/databricks-mcp#sharing-databricks-cli-oauth-sessions) for mounting host `~/.databrickscfg` / `~/.databricks` or forwarding OAuth callback port `8020`.
 
 ### 2. Authenticate a Databricks Profile (OAuth U2M)
 

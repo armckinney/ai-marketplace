@@ -34,10 +34,11 @@ flowchart TD
    command -v databricks-mcp-proxy && databricks-mcp-proxy version
    ```
    - If already installed on `PATH`, **do not reinstall** unless the user explicitly asked to upgrade or reinstall.
-   - If missing (or upgrading), install via the upstream release installer:
+   - If missing (or upgrading) on a host machine, install via the upstream release installer:
      ```bash
      curl -sSL https://raw.githubusercontent.com/armckinney/databricks-mcp-proxy/main/packaging/install.sh | bash
      ```
+   - For Dev Containers, recommend adding the [`databricks-mcp` Dev Container Feature](https://github.com/armckinney/containers/tree/main/features/src/databricks-mcp) (`https://github.com/armckinney/containers/releases/latest/download/devcontainer-feature-databricks-mcp.tgz`) to `.devcontainer/devcontainer.json` instead of manual container installs.
    - Confirm `databricks-mcp-proxy version` works on `PATH`. If installed to `~/.local/bin` and that directory is not on `PATH`, show the exact shell export line to add it.
 
 2. **Check Databricks CLI (for interactive U2M OAuth)**:

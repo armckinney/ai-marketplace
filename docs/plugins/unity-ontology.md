@@ -27,10 +27,22 @@ Connects AI coding assistants to **Databricks Unity Ontology** (Unity Gateway `s
 
 ## Prerequisites & Quick Setup
 
-1. Install **`databricks-mcp-proxy`** on your `PATH` (or run `/unity-ontology:setup`; inside Dev Containers, use the [`databricks-mcp`](https://github.com/armckinney/containers/tree/main/features/src/databricks-mcp) feature):
-   ```bash
-   curl -sSL https://raw.githubusercontent.com/armckinney/databricks-mcp-proxy/main/packaging/install.sh | bash
-   ```
+1. Install **`databricks-mcp-proxy`** on your `PATH`:
+   - **Host machine** (or run `/unity-ontology:setup`):
+     ```bash
+     curl -sSL https://raw.githubusercontent.com/armckinney/databricks-mcp-proxy/main/packaging/install.sh | bash
+     ```
+   - **Dev Containers**: Add the [`databricks-mcp` Dev Container Feature](https://github.com/armckinney/containers/tree/main/features/src/databricks-mcp) from [`armckinney/containers`](https://github.com/armckinney/containers) (installs both `databricks` CLI v0.200+ and `databricks-mcp-proxy`):
+     ```jsonc
+     {
+       "features": {
+         "https://github.com/armckinney/containers/releases/latest/download/devcontainer-feature-databricks-mcp.tgz": {
+           "databricksCliVersion": "latest",
+           "databricksMcpProxyVersion": "latest"
+         }
+       }
+     }
+     ```
 2. Install the modern Go **`databricks` CLI** (`v0.200+`) and authenticate via OAuth (or configure any Databricks Unified Auth provider):
    ```bash
    databricks auth login --host https://<WORKSPACE_HOST>
