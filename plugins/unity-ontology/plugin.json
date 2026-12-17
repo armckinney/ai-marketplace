@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "unity-ontology",
+  "version": "0.1.0",
+  "description": "Databricks Unity Ontology MCP integration and grounding skill for domain definitions, business rules, metrics, data caveats, and safe knowledge capture",
+  "author": {
+    "name": "Andrew McKinney",
+    "url": "https://github.com/armckinney"
+  },
+  "repository": "https://github.com/armckinney/ai-marketplace",
+  "license": "Apache-2.0",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "unity-ontology",
+    "databricks",
+    "genie-one",
+    "unity-catalog",
+    "ontology",
+    "mcp",
+    "agent-skills",
+    "semantic-layer"
+  ]
+}

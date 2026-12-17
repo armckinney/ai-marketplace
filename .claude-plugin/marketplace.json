@@ -43,6 +43,18 @@
       "source": "./plugins/career-kit",
       "repository": "https://github.com/armckinney/ai-marketplace",
       "license": "Apache-2.0"
+    },
+    {
+      "name": "unity-ontology",
+      "description": "Databricks Unity Ontology MCP integration and grounding skill for domain definitions, business rules, metrics, data caveats, and safe knowledge capture",
+      "version": "0.1.0",
+      "author": {
+        "name": "Andrew McKinney"
+      },
+      "category": "development",
+      "source": "./plugins/unity-ontology",
+      "repository": "https://github.com/armckinney/ai-marketplace",
+      "license": "Apache-2.0"
     }
   ]
 }

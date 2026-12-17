@@ -7,7 +7,6 @@
   "workspaceFolder": "/workspaces/ai-marketplace",
   "features": {
     "https://github.com/armckinney/containers/releases/latest/download/devcontainer-feature-antigravity.tgz": {},
-    "https://github.com/armckinney/containers/releases/latest/download/devcontainer-feature-codex.tgz": {},
     "https://github.com/armckinney/containers/releases/latest/download/devcontainer-feature-gyrus.tgz": {},
     "https://github.com/armckinney/containers/releases/latest/download/devcontainer-feature-vscode-customizations.tgz": {}
   },

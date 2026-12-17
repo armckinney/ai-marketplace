@@ -1,0 +1,19 @@
+{
+  "name": "unity-ontology",
+  "version": "0.1.0",
+  "description": "Databricks Unity Ontology MCP integration and grounding skill for domain definitions, business rules, metrics, data caveats, and safe knowledge capture",
+  "author": {
+    "name": "Andrew McKinney"
+  },
+  "repository": "https://github.com/armckinney/ai-marketplace",
+  "license": "Apache-2.0",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Unity Ontology",
+    "shortDescription": "Databricks Unity Ontology MCP server and grounding skill for domain definitions, metrics, and rules",
+    "developerName": "Andrew McKinney",
+    "category": "Productivity",
+    "logo": "./assets/logo.svg"
+  }
+}

@@ -28,6 +28,12 @@
       "source": "./plugins/career-kit",
       "description": "Career development toolkit for distilling CAR/XYZ achievements, curating tailored resumes, and preparing stage-specific interview materials",
       "version": "1.0.0"
+    },
+    {
+      "name": "unity-ontology",
+      "source": "./plugins/unity-ontology",
+      "description": "Databricks Unity Ontology MCP integration and grounding skill for domain definitions, business rules, metrics, data caveats, and safe knowledge capture",
+      "version": "0.1.0"
     }
   ]
 }
